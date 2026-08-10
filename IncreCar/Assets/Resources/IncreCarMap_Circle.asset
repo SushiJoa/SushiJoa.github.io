@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c1a08e8b6f214d31a68416a7d2d5f012, type: 3}
+  m_Name: IncreCarMap_Circle
+  m_EditorClassIdentifier: 
+  id: circle
+  displayName: Orbit Bowl
+  description: A circular arena with curved reflection routes, moving Bounties, and a higher base payout.
+  sortOrder: 1
+  mapPrefab: {fileID: 0}
+  shape: 1
+  squareSize: {x: 20, y: 20}
+  circleRadius: 10
+  circleWallSegments: 44
+  wallThickness: 1
+  circularCenterReflectionBias: 0.18
+  floorColor: {r: 0.13, g: 0.34, b: 0.38, a: 1}
+  wallColor: {r: 0.78, g: 0.94, b: 0.91, a: 1}
+  requiredPreviousMapId: square
+  unlockRequiredRunEarnings: 40
+  rewardMultiplier: 1.35
+  defaultBounties:
+  - archetype: 2
+    tier: 0
+    weight: 0.38
+  - archetype: 1
+    tier: 0
+    weight: 0.3
+  - archetype: 2
+    tier: 1
+    weight: 0.1
+  - archetype: 1
+    tier: 1
+    weight: 0.07
+  - archetype: 2
+    tier: 2
+    weight: 0.025
+  specialBounties:
+  - archetype: 3
+    tier: 0
+    weight: 0.085
+  - archetype: 3
+    tier: 1
+    weight: 0.03
+  - archetype: 3
+    tier: 2
+    weight: 0.01
+  externalSpecialBountySlots: 1
